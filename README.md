@@ -17,6 +17,9 @@
 
 <h1 align="center">YT Telegram</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Descarga videos de YouTube con un bot de Telegram.
 </p>
